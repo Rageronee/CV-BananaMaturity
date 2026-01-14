@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <!-- Background Circle for Contrast -->
+  <circle cx="50" cy="50" r="48" fill="#F8FAFC" class="dark-support"/>
+  
+  <!-- Geometric Banana Shape -->
+  <path d="M28 72C28 72 35 84 54 84C73 84 86 65 86 42C86 35 84 25 82 20C82 20 78 22 75 25C72 28 74 35 74 35C74 35 58 45 42 60C35 66 28 72 28 72Z" fill="#EAB308"/>
+  
+  <!-- Tech Accent Lines -->
+  <path d="M48 64L76 38" stroke="#FEF9C3" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="50" cy="50" r="42" stroke="#0F172A" stroke-width="4" stroke-opacity="0.1"/>
+  
+  <!-- Modern Tip -->
+  <path d="M28 72L22 78" stroke="#713F12" stroke-width="4" stroke-linecap="round"/>
+  <path d="M82 20L84 14" stroke="#713F12" stroke-width="4" stroke-linecap="round"/>
+</svg>

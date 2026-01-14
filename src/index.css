@@ -1,1 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;800&display=swap');
 @import "tailwindcss";
+
+@layer components {
+
+    /* Premium Scrollbar */
+    ::-webkit-scrollbar {
+        width: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+        background-color: #09090b;
+        /* Zinc-950 */
+    }
+
+    ::-webkit-scrollbar-thumb {
+        background-color: #27272a;
+        /* Zinc-800 */
+        border-radius: 9999px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+        background-color: #3f3f46;
+        /* Zinc-700 */
+    }
+}
+
+:root {
+    font-family: 'Outfit', sans-serif;
+    font-feature-settings: "cv11", "ss01";
+    color-scheme: dark;
+    /* Force Dark Scheme */
+}
+
+body {
+    background-color: #000000;
+    color: #f4f4f5;
+    /* Zinc-100 */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* Premium subtle gradient background */
+    background-image:
+        radial-gradient(circle at 50% 0%, #1e1b4b 0%, transparent 40%),
+        radial-gradient(circle at 100% 0%, #3f2c06 0%, transparent 30%);
+    background-attachment: fixed;
+}
+
+::selection {
+    background-color: rgba(234, 179, 8, 0.2);
+    /* Yellow-500 low opacity */
+    color: #fef08a;
+    /* Yellow-200 */
+}
