@@ -49,7 +49,7 @@ export function ProcessVisualizer({ canvasRefs }) {
     ];
 
     return (
-        <Card className="p-6">
+        <Card className="p-6 h-full">
             <h2 className="font-bold text-lg mb-6 flex items-center gap-2 text-slate-800 dark:text-white">
                 <Activity className="text-yellow-500" size={20} />
                 Visualisasi Tahapan Proses

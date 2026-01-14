@@ -21,14 +21,18 @@ export function useBananaAnalysis() {
     const resetAnalysis = () => {
         setResult(null);
         setError(null);
+        setSelectedImage(null);
     };
 
     const handleImageUpload = (file) => {
         if (file) {
             const reader = new FileReader();
             reader.onload = (event) => {
+                // Clear previous results/errors first
+                setResult(null);
+                setError(null);
+                // Set the new image
                 setSelectedImage(event.target.result);
-                resetAnalysis();
             };
             reader.readAsDataURL(file);
         }

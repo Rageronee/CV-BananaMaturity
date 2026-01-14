@@ -1,4 +1,4 @@
-# BananaSmart - AI Maturity Detection 🍌
+# BananaSmart - Maturity Detection 🍌
 
 ![License](https://img.shields.io/badge/license-MIT-blue.svg) ![React](https://img.shields.io/badge/React-19.0-61DAFB.svg) ![Vite](https://img.shields.io/badge/Vite-6.0-646CFF.svg) ![Tailwind](https://img.shields.io/badge/Tailwind-4.0-38B2AC.svg)
 

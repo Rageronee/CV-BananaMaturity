@@ -36,26 +36,29 @@ function AppContent() {
                     initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.5 }}
-                    className="grid grid-cols-1 lg:grid-cols-12 gap-8"
+                    className="space-y-8"
                 >
+                    {/* TOP SECTION: Input & Process Visualization */}
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                        {/* Input Column - Stretches to match height if we use grid */}
+                        <div className="lg:col-span-4 h-full">
+                            <BananaUploader
+                                selectedImage={selectedImage}
+                                onUpload={handleImageUpload}
+                                onAnalyze={analyzeImage}
+                                isProcessing={isProcessing}
+                                onClear={resetAnalysis}
+                            />
+                        </div>
 
-                    {/* LEFT COLUMN: Input & Results */}
-                    <div className="lg:col-span-5 space-y-6">
-                        <BananaUploader
-                            selectedImage={selectedImage}
-                            onUpload={handleImageUpload}
-                            onAnalyze={analyzeImage}
-                            isProcessing={isProcessing}
-                            onClear={resetAnalysis}
-                        />
-
-                        <ResultCard result={result} />
+                        {/* Visualizer Column */}
+                        <div className="lg:col-span-8 h-full">
+                            <ProcessVisualizer canvasRefs={canvasRefs} />
+                        </div>
                     </div>
 
-                    {/* RIGHT COLUMN: Visualizer */}
-                    <div className="lg:col-span-7">
-                        <ProcessVisualizer canvasRefs={canvasRefs} />
-                    </div>
+                    {/* BOTTOM SECTION: Results (Full Width) */}
+                    <ResultCard result={result} />
 
                 </motion.div>
             </main>

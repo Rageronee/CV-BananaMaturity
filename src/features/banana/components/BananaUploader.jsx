@@ -5,7 +5,7 @@ import { Card, Button } from '../../../components/ui';
 
 export function BananaUploader({ selectedImage, onUpload, onClear, onAnalyze, isProcessing }) {
     return (
-        <Card className="p-6 flex flex-col gap-6">
+        <Card className="p-6 flex flex-col gap-6 h-full justify-between">
             <h2 className="text-lg font-bold text-white mb-0 flex items-center gap-2">
                 <Camera className="text-yellow-500" size={20} />
                 Input Citra
@@ -86,7 +86,20 @@ export function BananaUploader({ selectedImage, onUpload, onClear, onAnalyze, is
                         "Analisis Kematangan"
                     )}
                 </Button>
+
+                {/* Tips Alert */}
+                <div className="bg-yellow-500/10 border border-yellow-500/20 rounded-lg p-3 text-xs text-yellow-500/80">
+                    <p className="font-bold mb-1 flex items-center gap-1.5">
+                        <span className="w-1 h-1 rounded-full bg-yellow-500"></span>
+                        Tips Hasil Optimal:
+                    </p>
+                    <ul className="list-disc list-inside space-y-0.5 opacity-80 pl-1">
+                        <li>Gunakan background polos (Putih/Hitam)</li>
+                        <li>Pastikan pencahayaan terang & merata</li>
+                        <li>Foto 1 buah pisang secara utuh</li>
+                    </ul>
+                </div>
             </div>
-        </Card>
+        </Card >
     );
 }
